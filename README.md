@@ -11,7 +11,7 @@ crossings. It accepts either:
 The first release packages the validated **real Stevens-operator, effective-J**
 workflow used in the source notebooks. It supports rank-2 and rank-4 coefficients
 and is directly suitable for Ce\(^{3+}\), \(J=5/2\). The architecture allows
-rank-6 support to be added later for ions with larger \(J\).
+rank-6 support to be added later for ions with larger \(J\). Currently meant to work for the J = 5/2 class of rare earth elements.
 
 ## Installation
 
